@@ -6,4 +6,4 @@ I am a fourth-year student doing a specialist in Computer Science and a major in
 My email address is [gerd[dot]bizi[at]mail[dot]utoronto[dot]ca](gerd.bizi@mail.utoronto.ca)
 
 # Journal
-- [Account Setup][https://github.com/bcb420-2024/Gerd_Bizi/wiki/Journal-Entry:-Account-Setup]
+- [Account Setup](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Journal-Entry:-Account-Setup)
