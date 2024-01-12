@@ -1,6 +1,9 @@
 This is Gerd Bizi's wiki for BCB420H1 @ U of T St. George for the Winter 2024 semester.
 
-### About Me
+# About Me
 I am a fourth-year student doing a specialist in Computer Science and a major in Biochemistry.
 
 My email address is [gerd[dot]bizi[at]mail[dot]utoronto[dot]ca](gerd.bizi@mail.utoronto.ca)
+
+# Wiki Pages
+- 
