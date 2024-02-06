@@ -7,3 +7,4 @@ My email address is [gerd[dot]bizi[at]mail[dot]utoronto[dot]ca](gerd.bizi@mail.u
 
 # Journal
 - [Account Setup](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Journal-Entry:-Account-Setup)
+- [R Review Notes](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Journal-Entry:-R_Basics)
