@@ -1,4 +1,5 @@
 This entry will document using the g:Profiler as per the homework assignment guidelines.
+_Time taken:_ 30 minutes
 
 ## Getting started
 - First, I viewed the Bader Lab's [tutorial](https://baderlab.github.io/CBW_Pathways_2023/gprofiler-lab.html#gprofiler-lab) on using the g:Profiler. The UI was intuitive.
