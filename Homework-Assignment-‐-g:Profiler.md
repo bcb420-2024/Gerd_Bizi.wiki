@@ -1,4 +1,5 @@
 This entry will document using the g:Profiler as per the homework assignment guidelines.
+
 _Time taken:_ 30 minutes
 
 ## Getting started
