@@ -2,3 +2,5 @@
 > * This is evidenced by the their PCA, where the shape of it strongly resembles my MDS plot from assignment 1
 > * These facts thus lead me to normalizing the data together
 > * It should be noted that the group used DeSeq2 instead of EdgeR for their analysis
+
+* Creating the design matrix was particularly fickle. Instead of having range of values for its cells, it all becomes categorical data, with the variable being a column header, and a `1` denoting it's of that condition
