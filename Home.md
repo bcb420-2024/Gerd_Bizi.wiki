@@ -15,4 +15,4 @@ My email address is [gerd[dot]bizi[at]mail[dot]utoronto[dot]ca](gerd.bizi@mail.u
 - [Account Setup](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Journal-Entry:-Account-Setup)
 - [g:Profiler](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Homework-Assignment-%E2%80%90-g:Profiler)
 - [GSEA](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Homework-Assignment:-GSEA)
-- [Annotation Dataset - CHESS3)(https://github.com/bcb420-2024/Gerd_Bizi/wiki/Homework-Assignment-%E2%80%90-Annotation-Sources-%E2%80%90-CHESS-3)
+- [Annotation Dataset - CHESS3](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Homework-Assignment-%E2%80%90-Annotation-Sources-%E2%80%90-CHESS-3)
