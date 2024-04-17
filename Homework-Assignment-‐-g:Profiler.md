@@ -1,4 +1,6 @@
-This entry will document using the g:Profiler as per the homework assignment guidelines.
+*Objective*: Document using the g:Profiler as per the homework assignment guidelines.
+
+_Estimated time:_ 1 hour
 
 _Time taken:_ 30 minutes
 
