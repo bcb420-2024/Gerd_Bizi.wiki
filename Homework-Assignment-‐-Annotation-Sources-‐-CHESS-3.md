@@ -1,5 +1,8 @@
-Here, I found the **CHESS3** dataset, and I will talk about it below.
-_Time taken:_ 30 minutes
+**Objective**: Here, I found the **CHESS3** dataset, and I will talk about it below.
+
+*Estimated Time*: 1 hour
+
+*Time Taken*: 30 minutes
 
 ## Why did I pick this dataset?
 I'm always interested in trying to related protein structure into my analyses, and seeing that AlphaFold predictions are used with this dataset made me choose it.
