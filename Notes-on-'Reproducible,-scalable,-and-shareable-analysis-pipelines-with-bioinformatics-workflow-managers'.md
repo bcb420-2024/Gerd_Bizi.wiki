@@ -32,3 +32,40 @@ _Reading time_: 90 minutes
 ### Integration into Our Own Findings:
 - Utilize community-shared pipelines to accelerate analyses
 - Track all computational steps and parameters to enhance the transparency and reproducibility of our results
+
+### Citation
+```{BibTeX}
+@ARTICLE{Wratten2021-iq,
+  title     = "Reproducible, scalable, and shareable analysis pipelines with
+               bioinformatics workflow managers",
+  author    = "Wratten, Laura and Wilm, Andreas and G{\"o}ke, Jonathan",
+  abstract  = "The rapid growth of high-throughput technologies has transformed
+               biomedical research. With the increasing amount and complexity
+               of data, scalability and reproducibility have become essential
+               not just for experiments, but also for computational analysis.
+               However, transforming data into information involves running a
+               large number of tools, optimizing parameters, and integrating
+               dynamically changing reference data. Workflow managers were
+               developed in response to such challenges. They simplify pipeline
+               development, optimize resource usage, handle software
+               installation and versions, and run on different compute
+               platforms, enabling workflow portability and sharing. In this
+               Perspective, we highlight key features of workflow managers,
+               compare commonly used approaches for bioinformatics workflows,
+               and provide a guide for computational and noncomputational
+               users. We outline community-curated pipeline initiatives that
+               enable novice and experienced users to perform complex,
+               best-practice analyses without having to manually assemble
+               workflows. In sum, we illustrate how workflow managers
+               contribute to making computational analysis in biomedical
+               research shareable, scalable, and reproducible.",
+  journal   = "Nat. Methods",
+  publisher = "Springer Science and Business Media LLC",
+  volume    =  18,
+  number    =  10,
+  pages     = "1161--1168",
+  month     =  oct,
+  year      =  2021,
+  language  = "en"
+}
+```
