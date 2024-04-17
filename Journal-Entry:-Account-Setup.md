@@ -1,4 +1,8 @@
-I began to get acclimated to using Docker.
+**Objective**: Learn how to run a Docker image and make a simple `Hello World` file.
+
+_Estimated time:_ 1 hour
+
+_Time taken:_ 1 hour
 
 I followed the instructions Prof. Isserlin laid out on Quercus. To summarize:
 
