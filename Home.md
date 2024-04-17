@@ -22,4 +22,5 @@ My email address is [gerd[dot]bizi[at]mail[dot]utoronto[dot]ca](gerd.bizi@mail.u
 ### Notes on Readings
 1. [The five pillars of computational reproducibility:
 bioinformatics and beyond](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'The-five-pillars-of-computational-reproducibility:-bioinformatics-and-beyond')
-2. a
+2. [Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Reproducible,-scalable,-and-shareable-analysis-pipelines-with-bioinformatics-workflow-managers')
+3. 
