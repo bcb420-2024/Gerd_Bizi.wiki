@@ -1,5 +1,7 @@
 **Objective**: Document any thoughts or findings I had while working on A1
+
 __Estimated Time__: 24 hours
+
 __Time Taken__: 36 hours
 
 - Most of what I wanted to write for A1 was included in the assignment itself.
