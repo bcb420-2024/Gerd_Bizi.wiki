@@ -1,4 +1,4 @@
-*Objective*: Document using the g:Profiler as per the homework assignment guidelines.
+**Objective**: Document using the g:Profiler as per the homework assignment guidelines.
 
 _Estimated time:_ 1 hour
 
