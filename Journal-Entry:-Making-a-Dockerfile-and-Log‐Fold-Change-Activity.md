@@ -1,7 +1,10 @@
-This entry will document making a Dockerfile and the associated activity.
-The accompanying code can be found [here](https://github.com/bcb420-2024/Gerd_Bizi/tree/main/docker_homework).
+**Objective**: Document making a Dockerfile and the associated activity.
+
+_Estimated time:_ 45 minutes
 
 _Time taken:_ 45 minutes
+
+The accompanying code can be found [here](https://github.com/bcb420-2024/Gerd_Bizi/tree/main/docker_homework).
 
 ## Making a Dockerfile
 - I looked up how to pull from a docker file using the `FROM` command
