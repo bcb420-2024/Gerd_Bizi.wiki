@@ -1,3 +1,9 @@
+**Objective**: Document any thoughts or findings I had while working on A1
+
+*Estimated Time*: 24 hours
+
+*Time Taken*: 36 hours
+
 - Most of what I wanted to write for A1 was included in the assignment itself.
 - It took far longer than I anticipated due to illness, and then trying to reason with the fact that I needed to take the entire SuperSeries, not just the SubSeries that I previously picked.
 - It's easier to load in information from the GEO using the GEO2R protocol than others, I found.
