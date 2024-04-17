@@ -1,5 +1,7 @@
 **Objective**: Review concepts, functions, and syntaxes in R in preparation for the R quiz.
+
 _Estimated Time_: 2 hours
+
 _Time Taken_: 6 hours
 
 ```
