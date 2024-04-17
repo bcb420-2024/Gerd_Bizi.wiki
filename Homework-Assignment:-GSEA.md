@@ -1,4 +1,6 @@
-This entry will document using GSEA as per the homework assignment guidelines.
+**Objective**: Document using GSEA as per the homework assignment guidelines.
+
+_Estimated time:_ 30 minutes
 
 _Time taken:_ 15 minutes
 
