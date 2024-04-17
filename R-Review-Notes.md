@@ -1,3 +1,7 @@
+**Objective**: Review concepts, functions, and syntaxes in R in preparation for the R quiz.
+_Estimated Time_: 2 hours
+_Time Taken_: 6 hours
+
 ```
 numbers <- c(16, 20, 3, 5, 9)
 lastNum <- tail(numbers, 2)
