@@ -34,6 +34,6 @@ bioinformatics and beyond](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-o
 11. [Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Pathway-enrichment-analysis-and-visualization-of-omics-data-using-g:Profiler,-GSEA,-Cytoscape-and-EnrichmentMap')
 
 ### Additional Readings and Research
-- [PyDESeq2 and edgePy]()
-- [fGSEA]()
+- [PyDESeq2 and edgePy](https://github.com/bcb420-2024/Gerd_Bizi/wiki/'PyDESeq2-and-edgePy')
+- [fGSEA](https://github.com/bcb420-2024/Gerd_Bizi/wiki/fGSEA)
 - [noisyR]()
