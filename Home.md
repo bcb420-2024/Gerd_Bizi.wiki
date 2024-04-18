@@ -23,4 +23,12 @@ My email address is [gerd[dot]bizi[at]mail[dot]utoronto[dot]ca](gerd.bizi@mail.u
 1. [The five pillars of computational reproducibility:
 bioinformatics and beyond](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'The-five-pillars-of-computational-reproducibility:-bioinformatics-and-beyond')
 2. [Reproducible, scalable, and shareable analysis pipelines with bioinformatics workflow managers](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Reproducible,-scalable,-and-shareable-analysis-pipelines-with-bioinformatics-workflow-managers')
-3. 
+3. [RNA sequencing: the teenage years](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'RNA-sequencing:-the-teenage-years')
+4. [Selecting between‐sample RNA‐Seq normalization methods from the perspective of their assumptions](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Selecting-between%E2%80%90sample-RNA%E2%80%90Seq-normalization-methods-from-the-perspective-of-their-assumptions')
+5. [A scaling normalization method for differential expression analysis of RNA-seq data](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'A-scaling-normalization-method-for-differential-expression-analysis-of-RNA%E2%80%90seq-data')
+6. [Count-based differential expression analysis of RNA sequencing data using R and Bioconductor](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Count%E2%80%90based-differential-expression-analysis-of-RNA-sequencing-data-using-R-and-Bioconductor')
+7. [edgeR 4.0: powerful differential analysis of sequencing data with expanded functionality and improved support for small counts and larger datasets](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'edgeR-4.0:-powerful-differential-analysis-of-sequencing-data-with-expanded-functionality-and-improved-support-for-small-counts-and-larger-datasets')
+8. [Impact of outdated gene annotations on pathway enrichment analysis]
+9. []()
+10. []()
+11. []()
