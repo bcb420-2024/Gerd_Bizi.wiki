@@ -49,7 +49,9 @@ format_fgsea_results<- function(gsea_list, current_ranks){
   return(formatted_gsea_results)
 }
 
+
 ### Citation
+
 ```{BibTeX}
 @UNPUBLISHED{Korotkevich2016-yy,
   title       = "Fast gene set enrichment analysis",
