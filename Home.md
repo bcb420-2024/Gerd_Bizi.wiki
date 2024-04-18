@@ -32,3 +32,8 @@ bioinformatics and beyond](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-o
 9. [Toward a gold standard for benchmarking gene set enrichment analysis]()
 10. [Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Toward-a-gold-standard-for-benchmarking-gene-set-enrichment-analysis')
 11. [Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Pathway-enrichment-analysis-and-visualization-of-omics-data-using-g:Profiler,-GSEA,-Cytoscape-and-EnrichmentMap')
+
+### Additional Readings and Research
+- [PyDESeq2 and edgePy]()
+- [fGSEA]()
+- [noisyR]()
