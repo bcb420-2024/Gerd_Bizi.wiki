@@ -36,4 +36,4 @@ bioinformatics and beyond](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-o
 ### Additional Readings and Research
 - [PyDESeq2 and edgePy](https://github.com/bcb420-2024/Gerd_Bizi/wiki/PyDESeq2-and-edgePy)
 - [fGSEA](https://github.com/bcb420-2024/Gerd_Bizi/wiki/fGSEA)
-- [noisyR]()
+- [noisyR](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'noisyR:-enhancing-biological-signal-in-sequencing-datasets-by-characterizing-random-technical-noise')
