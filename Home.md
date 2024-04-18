@@ -28,7 +28,7 @@ bioinformatics and beyond](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-o
 5. [A scaling normalization method for differential expression analysis of RNA-seq data](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'A-scaling-normalization-method-for-differential-expression-analysis-of-RNA%E2%80%90seq-data')
 6. [Count-based differential expression analysis of RNA sequencing data using R and Bioconductor](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Count%E2%80%90based-differential-expression-analysis-of-RNA-sequencing-data-using-R-and-Bioconductor')
 7. [edgeR 4.0: powerful differential analysis of sequencing data with expanded functionality and improved support for small counts and larger datasets](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'edgeR-4.0:-powerful-differential-analysis-of-sequencing-data-with-expanded-functionality-and-improved-support-for-small-counts-and-larger-datasets')
-8. [Impact of outdated gene annotations on pathway enrichment analysis]
-9. []()
-10. []()
-11. []()
+8. [Impact of outdated gene annotations on pathway enrichment analysis](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Impact-of-outdated-gene-annotations-on-pathway-enrichment-analysis')
+9. [Toward a gold standard for benchmarking gene set enrichment analysis]()
+10. [Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Toward-a-gold-standard-for-benchmarking-gene-set-enrichment-analysis')
+11. [Pathway enrichment analysis and visualization of omics data using g:Profiler, GSEA, Cytoscape and EnrichmentMap](https://github.com/bcb420-2024/Gerd_Bizi/wiki/Notes-on-'Pathway-enrichment-analysis-and-visualization-of-omics-data-using-g:Profiler,-GSEA,-Cytoscape-and-EnrichmentMap')
