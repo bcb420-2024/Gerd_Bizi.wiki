@@ -45,6 +45,8 @@ Our analysis was quite robust and it approximated our paper's original results q
 - Look at more TFs to see if there are more 'one-to-one' mappings for significant pathways
 - Perform Cytoscape analysis with the g:Profiler results
 - Learn Cytoscape a little better such that it could be used in other contexts
+- Do the Cytoscape networks for the other conditions
+- Try some other GSEA software s.t. we can do the patient analyses
 - Get in touch with former PI regarding project and sharing results with him
 
 Thank you for the excellent semester, I've learned a lot, and feel like I've become a better bioinformatician. I've become much stronger with R, and have also thoroughly explored many packages used in R.
